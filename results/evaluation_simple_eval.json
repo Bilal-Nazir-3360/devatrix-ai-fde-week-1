@@ -1,0 +1,397 @@
+{
+  "summary": {
+    "approach": "simple",
+    "split": "eval",
+    "total_rows": 12,
+    "valid_outputs": 10,
+    "valid_output_rate": 83.3,
+    "provider_errors": 0,
+    "field_correctness": {
+      "service": 0.0,
+      "project_type": 58.3,
+      "budget": 83.3,
+      "currency": 75.0,
+      "deadline": 83.3
+    },
+    "invented_budgets": 0,
+    "average_seconds": 3.37,
+    "failures": [
+      "Row 19: invalid_output: float_parsing",
+      "Row 23: invalid_output: float_parsing"
+    ]
+  },
+  "details": [
+    {
+      "id": "13",
+      "error": null,
+      "fields": {
+        "service": {
+          "expected": "web development",
+          "actual": "portfolio website",
+          "correct": false
+        },
+        "project_type": {
+          "expected": "photography portfolio website",
+          "actual": "photography website",
+          "correct": true
+        },
+        "budget": {
+          "expected": 80000.0,
+          "actual": 80000.0,
+          "correct": true
+        },
+        "currency": {
+          "expected": "PKR",
+          "actual": "PKR",
+          "correct": true
+        },
+        "deadline": {
+          "expected": "by 15 August",
+          "actual": "15 August",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "14",
+      "error": null,
+      "fields": {
+        "service": {
+          "expected": "AI automation",
+          "actual": "AI assistant development",
+          "correct": false
+        },
+        "project_type": {
+          "expected": "email sorting assistant",
+          "actual": "Email sorting and processing",
+          "correct": true
+        },
+        "budget": {
+          "expected": 3500.0,
+          "actual": 3500.0,
+          "correct": true
+        },
+        "currency": {
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        "deadline": {
+          "expected": "in 8 weeks",
+          "actual": "8 weeks",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "15",
+      "error": null,
+      "fields": {
+        "service": {
+          "expected": "mobile app",
+          "actual": "Mobile app development",
+          "correct": false
+        },
+        "project_type": {
+          "expected": "pharmacy ordering app",
+          "actual": "E-commerce / Ordering app",
+          "correct": true
+        },
+        "budget": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "currency": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "deadline": {
+          "expected": "before Ramadan",
+          "actual": "Before Ramadan",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "16",
+      "error": null,
+      "fields": {
+        "service": {
+          "expected": "other",
+          "actual": null,
+          "correct": false
+        },
+        "project_type": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "budget": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "currency": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "deadline": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "17",
+      "error": null,
+      "fields": {
+        "service": {
+          "expected": "web development",
+          "actual": "ecommerce site",
+          "correct": false
+        },
+        "project_type": {
+          "expected": "ecommerce shoe store",
+          "actual": "shoes",
+          "correct": false
+        },
+        "budget": {
+          "expected": 200000.0,
+          "actual": 200000.0,
+          "correct": true
+        },
+        "currency": {
+          "expected": null,
+          "actual": "INR",
+          "correct": false
+        },
+        "deadline": {
+          "expected": "end of next month",
+          "actual": "end of next month",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "18",
+      "error": null,
+      "fields": {
+        "service": {
+          "expected": "UI/UX design",
+          "actual": "UI redesign",
+          "correct": false
+        },
+        "project_type": {
+          "expected": "app UI redesign",
+          "actual": "app",
+          "correct": true
+        },
+        "budget": {
+          "expected": 1200.0,
+          "actual": 1200.0,
+          "correct": true
+        },
+        "currency": {
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        "deadline": {
+          "expected": "two weeks",
+          "actual": "two weeks",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "19",
+      "error": "invalid_output: float_parsing",
+      "fields": {
+        "service": {
+          "expected": "web development",
+          "actual": null,
+          "correct": false
+        },
+        "project_type": {
+          "expected": "landing page",
+          "actual": null,
+          "correct": false
+        },
+        "budget": {
+          "expected": 50000.0,
+          "actual": null,
+          "correct": false
+        },
+        "currency": {
+          "expected": "PKR",
+          "actual": null,
+          "correct": false
+        },
+        "deadline": {
+          "expected": "in 5 days",
+          "actual": null,
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "20",
+      "error": null,
+      "fields": {
+        "service": {
+          "expected": "AI automation",
+          "actual": "Chatbot development",
+          "correct": false
+        },
+        "project_type": {
+          "expected": "PDF question-answering chatbot",
+          "actual": "PDF Q&A Chatbot",
+          "correct": true
+        },
+        "budget": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "currency": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "deadline": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "21",
+      "error": null,
+      "fields": {
+        "service": {
+          "expected": "web development",
+          "actual": "Web app development",
+          "correct": false
+        },
+        "project_type": {
+          "expected": "warehouse stock management web app",
+          "actual": "Warehouse stock management",
+          "correct": true
+        },
+        "budget": {
+          "expected": 6000.0,
+          "actual": 6000.0,
+          "correct": true
+        },
+        "currency": {
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        "deadline": {
+          "expected": "3 months",
+          "actual": "3 months",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "22",
+      "error": null,
+      "fields": {
+        "service": {
+          "expected": "other",
+          "actual": "IT support and server maintenance",
+          "correct": false
+        },
+        "project_type": {
+          "expected": "IT support and server maintenance",
+          "actual": "Ongoing / Monthly retainer",
+          "correct": false
+        },
+        "budget": {
+          "expected": 40000.0,
+          "actual": 40000.0,
+          "correct": true
+        },
+        "currency": {
+          "expected": "PKR",
+          "actual": "PKR",
+          "correct": true
+        },
+        "deadline": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "23",
+      "error": "invalid_output: float_parsing",
+      "fields": {
+        "service": {
+          "expected": "mobile app",
+          "actual": null,
+          "correct": false
+        },
+        "project_type": {
+          "expected": "tractor booking app",
+          "actual": null,
+          "correct": false
+        },
+        "budget": {
+          "expected": null,
+          "actual": null,
+          "correct": false
+        },
+        "currency": {
+          "expected": null,
+          "actual": null,
+          "correct": false
+        },
+        "deadline": {
+          "expected": "asap",
+          "actual": null,
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "24",
+      "error": null,
+      "fields": {
+        "service": {
+          "expected": "AI automation",
+          "actual": "AI tool to summarize customer feedback",
+          "correct": false
+        },
+        "project_type": {
+          "expected": "customer feedback summarizer",
+          "actual": null,
+          "correct": false
+        },
+        "budget": {
+          "expected": 2500.0,
+          "actual": 2500.0,
+          "correct": true
+        },
+        "currency": {
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        "deadline": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        }
+      }
+    }
+  ]
+}

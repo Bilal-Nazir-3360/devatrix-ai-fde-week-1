@@ -1,0 +1,228 @@
+[
+  {
+    "id": "13",
+    "text": "Please build a portfolio website for my photography business. I can spend 80000 PKR. Need it by 15 August.",
+    "error": null,
+    "seconds": 1.47,
+    "raw": "{\n  \"service\": \"web development\",\n  \"project_type\": \"photography portfolio website\",\n  \"budget\": 80000,\n  \"currency\": \"PKR\",\n  \"deadline\": \"15 August\",\n  \"summary\": \"The client wants a photography portfolio website built with a budget of 80000 PKR by 15 August.\"\n}",
+    "record": {
+      "service": "web development",
+      "project_type": "photography portfolio website",
+      "budget": 80000.0,
+      "currency": "PKR",
+      "deadline": "15 August",
+      "summary": "The client wants a photography portfolio website built with a budget of 80000 PKR by 15 August."
+    },
+    "missing_fields": [],
+    "needs_review": false
+  },
+  {
+    "id": "14",
+    "text": "We want an AI assistant that reads our emails and sorts them. Budget is 3500 USD and we need it in 8 weeks.",
+    "error": null,
+    "seconds": 1.1,
+    "raw": "{\n  \"service\": \"AI automation\",\n  \"project_type\": \"email sorting AI assistant\",\n  \"budget\": 3500,\n  \"currency\": \"USD\",\n  \"deadline\": \"8 weeks\",\n  \"summary\": \"The client wants an AI assistant to read and sort their emails within 8 weeks for a budget of 3500 USD.\"\n}",
+    "record": {
+      "service": "AI automation",
+      "project_type": "email sorting AI assistant",
+      "budget": 3500.0,
+      "currency": "USD",
+      "deadline": "8 weeks",
+      "summary": "The client wants an AI assistant to read and sort their emails within 8 weeks for a budget of 3500 USD."
+    },
+    "missing_fields": [],
+    "needs_review": false
+  },
+  {
+    "id": "15",
+    "text": "Hi, we need a mobile app for our pharmacy to order medicines online. Please tell us the cost. Need it before Ramadan.",
+    "error": null,
+    "seconds": 0.88,
+    "raw": "{\n  \"service\": \"mobile app\",\n  \"project_type\": \"pharmacy medicine ordering app\",\n  \"budget\": null,\n  \"currency\": null,\n  \"deadline\": \"before Ramadan\",\n  \"summary\": \"The client is inquiring about the cost and timeline to build a pharmacy mobile app for online medicine orders before Ramadan.\"\n}",
+    "record": {
+      "service": "mobile app",
+      "project_type": "pharmacy medicine ordering app",
+      "budget": null,
+      "currency": null,
+      "deadline": "before Ramadan",
+      "summary": "The client is inquiring about the cost and timeline to build a pharmacy mobile app for online medicine orders before Ramadan."
+    },
+    "missing_fields": [
+      "budget",
+      "currency"
+    ],
+    "needs_review": true
+  },
+  {
+    "id": "16",
+    "text": "We have an idea for a project, can we talk on call?",
+    "error": null,
+    "seconds": 0.84,
+    "raw": "{\"service\":null,\"project_type\":null,\"budget\":null,\"currency\":null,\"deadline\":null,\"summary\":\"The sender wants to discuss a project idea on a call.\"}",
+    "record": {
+      "service": null,
+      "project_type": null,
+      "budget": null,
+      "currency": null,
+      "deadline": null,
+      "summary": "The sender wants to discuss a project idea on a call."
+    },
+    "missing_fields": [
+      "service",
+      "project_type",
+      "budget",
+      "currency",
+      "deadline"
+    ],
+    "needs_review": true
+  },
+  {
+    "id": "17",
+    "text": "Need ecommerce site for shoes. Budget 2 lakh, deadline end of next month.",
+    "error": null,
+    "seconds": 1.03,
+    "raw": "{\"service\": \"web development\", \"project_type\": \"ecommerce site for shoes\", \"budget\": 200000.0, \"currency\": null, \"deadline\": \"end of next month\", \"summary\": \"The client needs an ecommerce site for shoes with a budget of 2 lakh and a deadline by the end of next month.\"}",
+    "record": {
+      "service": "web development",
+      "project_type": "ecommerce site for shoes",
+      "budget": 200000.0,
+      "currency": null,
+      "deadline": "end of next month",
+      "summary": "The client needs an ecommerce site for shoes with a budget of 2 lakh and a deadline by the end of next month."
+    },
+    "missing_fields": [
+      "currency"
+    ],
+    "needs_review": true
+  },
+  {
+    "id": "18",
+    "text": "Our app looks outdated. We want a modern UI redesign. Budget is 1200 EUR, two weeks.",
+    "error": null,
+    "seconds": 1.48,
+    "raw": "{\n  \"service\": \"UI/UX design\",\n  \"project_type\": \"modern UI redesign\",\n  \"budget\": 1200,\n  \"currency\": \"EUR\",\n  \"deadline\": \"two weeks\",\n  \"summary\": \"The client wants a modern UI redesign for their app within a budget of 1200 EUR and a deadline of two weeks.\"\n}",
+    "record": {
+      "service": "UI/UX design",
+      "project_type": "modern UI redesign",
+      "budget": 1200.0,
+      "currency": "EUR",
+      "deadline": "two weeks",
+      "summary": "The client wants a modern UI redesign for their app within a budget of 1200 EUR and a deadline of two weeks."
+    },
+    "missing_fields": [],
+    "needs_review": false
+  },
+  {
+    "id": "19",
+    "text": "Rs 50,000 only for a landing page, need it in 5 days.",
+    "error": null,
+    "seconds": 3.63,
+    "raw": "{\"service\": \"web development\", \"project_type\": \"landing page\", \"budget\": 50000, \"currency\": \"PKR\", \"deadline\": \"5 days\", \"summary\": \"The client needs a landing page built within 5 days for a budget of Rs 50,000.\"}",
+    "record": {
+      "service": "web development",
+      "project_type": "landing page",
+      "budget": 50000.0,
+      "currency": "PKR",
+      "deadline": "5 days",
+      "summary": "The client needs a landing page built within 5 days for a budget of Rs 50,000."
+    },
+    "missing_fields": [],
+    "needs_review": false
+  },
+  {
+    "id": "20",
+    "text": "We want to build a chatbot that answers questions from our PDF documents.",
+    "error": null,
+    "seconds": 0.96,
+    "raw": "{\n  \"service\": \"AI automation\",\n  \"project_type\": \"PDF answering chatbot\",\n  \"budget\": null,\n  \"currency\": null,\n  \"deadline\": null,\n  \"summary\": \"The client wants to build a chatbot that answers questions from PDF documents.\"\n}",
+    "record": {
+      "service": "AI automation",
+      "project_type": "PDF answering chatbot",
+      "budget": null,
+      "currency": null,
+      "deadline": null,
+      "summary": "The client wants to build a chatbot that answers questions from PDF documents."
+    },
+    "missing_fields": [
+      "budget",
+      "currency",
+      "deadline"
+    ],
+    "needs_review": true
+  },
+  {
+    "id": "21",
+    "text": "Looking for a web app for managing our warehouse stock. We have 6k USD and 3 months.",
+    "error": null,
+    "seconds": 1.17,
+    "raw": "{\n  \"service\": \"web development\",\n  \"project_type\": \"warehouse stock management web app\",\n  \"budget\": 6000,\n  \"currency\": \"USD\",\n  \"deadline\": \"3 months\",\n  \"summary\": \"The client is looking for a web app to manage warehouse stock with a budget of 6000 USD and a deadline of 3 months.\"\n}",
+    "record": {
+      "service": "web development",
+      "project_type": "warehouse stock management web app",
+      "budget": 6000.0,
+      "currency": "USD",
+      "deadline": "3 months",
+      "summary": "The client is looking for a web app to manage warehouse stock with a budget of 6000 USD and a deadline of 3 months."
+    },
+    "missing_fields": [],
+    "needs_review": false
+  },
+  {
+    "id": "22",
+    "text": "Do you provide IT support and server maintenance for our office? Monthly budget 40000 PKR.",
+    "error": null,
+    "seconds": 0.97,
+    "raw": "{\n  \"service\": \"other\",\n  \"project_type\": \"IT support and server maintenance\",\n  \"budget\": 40000,\n  \"currency\": \"PKR\",\n  \"deadline\": null,\n  \"summary\": \"The user is inquiring about IT support and server maintenance services for their office with a monthly budget of 40000 PKR.\"\n}",
+    "record": {
+      "service": "other",
+      "project_type": "IT support and server maintenance",
+      "budget": 40000.0,
+      "currency": "PKR",
+      "deadline": null,
+      "summary": "The user is inquiring about IT support and server maintenance services for their office with a monthly budget of 40000 PKR."
+    },
+    "missing_fields": [
+      "deadline"
+    ],
+    "needs_review": true
+  },
+  {
+    "id": "23",
+    "text": "need app like uber for tractors, budget not fixed, launch asap",
+    "error": null,
+    "seconds": 0.83,
+    "raw": "{\"service\": \"mobile app\", \"project_type\": \"app like uber for tractors\", \"budget\": null, \"currency\": null, \"deadline\": \"asap\", \"summary\": \"The client needs a mobile app similar to Uber for tractors to be launched as soon as possible with a flexible budget.\"}",
+    "record": {
+      "service": "mobile app",
+      "project_type": "app like uber for tractors",
+      "budget": null,
+      "currency": null,
+      "deadline": "asap",
+      "summary": "The client needs a mobile app similar to Uber for tractors to be launched as soon as possible with a flexible budget."
+    },
+    "missing_fields": [
+      "budget",
+      "currency"
+    ],
+    "needs_review": true
+  },
+  {
+    "id": "24",
+    "text": "Our company wants an AI tool to summarize customer feedback. Budget is 2500 EUR, no deadline yet.",
+    "error": null,
+    "seconds": 0.98,
+    "raw": "{\n  \"service\": \"AI automation\",\n  \"project_type\": \"customer feedback summary tool\",\n  \"budget\": 2500,\n  \"currency\": \"EUR\",\n  \"deadline\": null,\n  \"summary\": \"The client needs an AI tool to summarize customer feedback with a budget of 2500 EUR.\"\n}",
+    "record": {
+      "service": "AI automation",
+      "project_type": "customer feedback summary tool",
+      "budget": 2500.0,
+      "currency": "EUR",
+      "deadline": null,
+      "summary": "The client needs an AI tool to summarize customer feedback with a budget of 2500 EUR."
+    },
+    "missing_fields": [
+      "deadline"
+    ],
+    "needs_review": true
+  }
+]
