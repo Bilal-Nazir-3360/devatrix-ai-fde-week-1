@@ -22,12 +22,14 @@ def guided_prompt(text):
         "Rules:\n"
         "- service must be one of: web development, mobile app, AI automation, "
         "UI/UX design, other.\n"
+        "- project_type: a short description (2 to 5 words) of what is being built, "
+        "for example 'restaurant booking app'. Use null only if the message does not say.\n"
         "- budget is a number only, with no commas or symbols. 10k = 10000, 5 lakh = 500000.\n"
         "- currency must be PKR, USD or EUR, and only if the message says it.\n"
         "- If the message does not say the currency, use null. Do not guess.\n"
         "- If a value is not in the message, use null.\n"
         "- Never invent a budget.\n"
-        "- deadline: copy the words from the message.\n"
+        "- deadline: copy the words from the message. If it says no rush or no deadline, use null.\n"
         "- summary: one short sentence.\n\n"
         "Message: " + text
     )

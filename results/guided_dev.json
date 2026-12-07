@@ -3,15 +3,15 @@
     "id": "1",
     "text": "We need an online store for our clothing brand. Budget is 300000 PKR and we want it live by June.",
     "error": null,
-    "seconds": 1.3,
-    "raw": "{\n  \"service\": \"web development\",\n  \"project_type\": \"online store\",\n  \"budget\": 300000,\n  \"currency\": \"PKR\",\n  \"deadline\": \"June\",\n  \"summary\": \"Client needs an online store for their clothing brand with a budget of 300000 PKR by June.\"\n}",
+    "seconds": 1.13,
+    "raw": "{\"service\": \"web development\", \"project_type\": \"online store\", \"budget\": 300000.0, \"currency\": \"PKR\", \"deadline\": \"June\", \"summary\": \"The client needs an online store for their clothing brand with a budget of 300000 PKR and a June deadline.\"}",
     "record": {
       "service": "web development",
       "project_type": "online store",
       "budget": 300000.0,
       "currency": "PKR",
       "deadline": "June",
-      "summary": "Client needs an online store for their clothing brand with a budget of 300000 PKR by June."
+      "summary": "The client needs an online store for their clothing brand with a budget of 300000 PKR and a June deadline."
     },
     "missing_fields": [],
     "needs_review": false
@@ -20,18 +20,17 @@
     "id": "2",
     "text": "Can you build a mobile app for our gym? Not sure about the budget yet. Need it before summer.",
     "error": null,
-    "seconds": 1.5,
-    "raw": "{\n  \"service\": \"mobile app\",\n  \"project_type\": null,\n  \"budget\": null,\n  \"currency\": null,\n  \"deadline\": \"before summer\",\n  \"summary\": \"The user wants a mobile app built for their gym before summer.\"\n}",
+    "seconds": 1.02,
+    "raw": "{\n  \"service\": \"mobile app\",\n  \"project_type\": \"gym mobile app\",\n  \"budget\": null,\n  \"currency\": null,\n  \"deadline\": \"before summer\",\n  \"summary\": \"The client is looking for a gym mobile app to be completed before summer.\"\n}",
     "record": {
       "service": "mobile app",
-      "project_type": null,
+      "project_type": "gym mobile app",
       "budget": null,
       "currency": null,
       "deadline": "before summer",
-      "summary": "The user wants a mobile app built for their gym before summer."
+      "summary": "The client is looking for a gym mobile app to be completed before summer."
     },
     "missing_fields": [
-      "project_type",
       "budget",
       "currency"
     ],
@@ -41,37 +40,34 @@
     "id": "3",
     "text": "Looking for a chatbot to answer customer questions on WhatsApp. We can pay 2000 EUR within 4 weeks.",
     "error": null,
-    "seconds": 0.97,
-    "raw": "{\n  \"service\": \"AI automation\",\n  \"project_type\": null,\n  \"budget\": 2000,\n  \"currency\": \"EUR\",\n  \"deadline\": \"within 4 weeks\",\n  \"summary\": \"Seeking a WhatsApp chatbot for customer support with a budget of 2000 EUR.\"\n}",
+    "seconds": 1.32,
+    "raw": "{\n  \"service\": \"AI automation\",\n  \"project_type\": \"WhatsApp customer chatbot\",\n  \"budget\": 2000,\n  \"currency\": \"EUR\",\n  \"deadline\": \"within 4 weeks\",\n  \"summary\": \"The client needs a WhatsApp chatbot for customer service with a budget of 2000 EUR to be delivered in four weeks.\"\n}",
     "record": {
       "service": "AI automation",
-      "project_type": null,
+      "project_type": "WhatsApp customer chatbot",
       "budget": 2000.0,
       "currency": "EUR",
       "deadline": "within 4 weeks",
-      "summary": "Seeking a WhatsApp chatbot for customer support with a budget of 2000 EUR."
+      "summary": "The client needs a WhatsApp chatbot for customer service with a budget of 2000 EUR to be delivered in four weeks."
     },
-    "missing_fields": [
-      "project_type"
-    ],
-    "needs_review": true
+    "missing_fields": [],
+    "needs_review": false
   },
   {
     "id": "4",
     "text": "Hello, we need some software for our company. Please contact us.",
     "error": null,
-    "seconds": 0.82,
-    "raw": "{\n  \"service\": \"other\",\n  \"project_type\": null,\n  \"budget\": null,\n  \"currency\": null,\n  \"deadline\": null,\n  \"summary\": \"The sender requested company software and asked for contact.\"\n}",
+    "seconds": 1.11,
+    "raw": "{\"service\": \"other\", \"project_type\": \"company software\", \"budget\": null, \"currency\": null, \"deadline\": null, \"summary\": \"The client is inquiring about company software development services.\"}",
     "record": {
       "service": "other",
-      "project_type": null,
+      "project_type": "company software",
       "budget": null,
       "currency": null,
       "deadline": null,
-      "summary": "The sender requested company software and asked for contact."
+      "summary": "The client is inquiring about company software development services."
     },
     "missing_fields": [
-      "project_type",
       "budget",
       "currency",
       "deadline"
@@ -82,15 +78,15 @@
     "id": "5",
     "text": "Salam, we want a website for our school. Budget around 5 lakh PKR, need it in 2 months.",
     "error": null,
-    "seconds": 1.01,
-    "raw": "{\n  \"service\": \"web development\",\n  \"project_type\": \"school website\",\n  \"budget\": 500000,\n  \"currency\": \"PKR\",\n  \"deadline\": \"2 months\",\n  \"summary\": \"Client needs a school website developed with a budget of 500000 PKR and a 2-month deadline.\"\n}",
+    "seconds": 0.74,
+    "raw": "{\n  \"service\": \"web development\",\n  \"project_type\": \"school website\",\n  \"budget\": 500000,\n  \"currency\": \"PKR\",\n  \"deadline\": \"2 months\",\n  \"summary\": \"The client wants a school website developed within a budget of 5 lakh PKR and a 2-month deadline.\"\n}",
     "record": {
       "service": "web development",
       "project_type": "school website",
       "budget": 500000.0,
       "currency": "PKR",
       "deadline": "2 months",
-      "summary": "Client needs a school website developed with a budget of 500000 PKR and a 2-month deadline."
+      "summary": "The client wants a school website developed within a budget of 5 lakh PKR and a 2-month deadline."
     },
     "missing_fields": [],
     "needs_review": false
@@ -99,15 +95,15 @@
     "id": "6",
     "text": "Need a logo and UI design for our startup app. Budget 10k. Deadline next Friday.",
     "error": null,
-    "seconds": 1.61,
-    "raw": "{\n  \"service\": \"UI/UX design\",\n  \"project_type\": \"startup app\",\n  \"budget\": 10000,\n  \"currency\": null,\n  \"deadline\": \"next Friday\",\n  \"summary\": \"Need a logo and UI design for a startup app with a budget of 10k.\"\n}",
+    "seconds": 1.0,
+    "raw": "{\n  \"service\": \"UI/UX design\",\n  \"project_type\": \"startup app logo and UI\",\n  \"budget\": 10000,\n  \"currency\": null,\n  \"deadline\": \"next Friday\",\n  \"summary\": \"The client needs a logo and UI design for a startup app with a budget of 10k by next Friday.\"\n}",
     "record": {
       "service": "UI/UX design",
-      "project_type": "startup app",
+      "project_type": "startup app logo and UI",
       "budget": 10000.0,
       "currency": null,
       "deadline": "next Friday",
-      "summary": "Need a logo and UI design for a startup app with a budget of 10k."
+      "summary": "The client needs a logo and UI design for a startup app with a budget of 10k by next Friday."
     },
     "missing_fields": [
       "currency"
@@ -118,15 +114,15 @@
     "id": "7",
     "text": "We run a dental clinic and need an appointment booking website. Our budget is 1,500 USD. Launch on 1 September.",
     "error": null,
-    "seconds": 1.07,
-    "raw": "{\n  \"service\": \"web development\",\n  \"project_type\": \"appointment booking website\",\n  \"budget\": 1500,\n  \"currency\": \"USD\",\n  \"deadline\": \"1 September\",\n  \"summary\": \"A dental clinic needs an appointment booking website.\"\n}",
+    "seconds": 1.0,
+    "raw": "{\"service\": \"web development\", \"project_type\": \"appointment booking website\", \"budget\": 1500, \"currency\": \"USD\", \"deadline\": \"1 September\", \"summary\": \"A dental clinic needs an appointment booking website with a budget of 1500 USD and a deadline of 1 September.\"}",
     "record": {
       "service": "web development",
       "project_type": "appointment booking website",
       "budget": 1500.0,
       "currency": "USD",
       "deadline": "1 September",
-      "summary": "A dental clinic needs an appointment booking website."
+      "summary": "A dental clinic needs an appointment booking website with a budget of 1500 USD and a deadline of 1 September."
     },
     "missing_fields": [],
     "needs_review": false
@@ -135,18 +131,17 @@
     "id": "8",
     "text": "Looking for a team to automate our invoice processing with AI. Please share your rates.",
     "error": null,
-    "seconds": 1.11,
-    "raw": "{\n  \"service\": \"AI automation\",\n  \"project_type\": null,\n  \"budget\": null,\n  \"currency\": null,\n  \"deadline\": null,\n  \"summary\": \"The user is looking for a team to automate invoice processing using AI.\"\n}",
+    "seconds": 0.96,
+    "raw": "{\n  \"service\": \"AI automation\",\n  \"project_type\": \"invoice processing system\",\n  \"budget\": null,\n  \"currency\": null,\n  \"deadline\": null,\n  \"summary\": \"The client is looking for a team to automate their invoice processing using AI.\"\n}",
     "record": {
       "service": "AI automation",
-      "project_type": null,
+      "project_type": "invoice processing system",
       "budget": null,
       "currency": null,
       "deadline": null,
-      "summary": "The user is looking for a team to automate invoice processing using AI."
+      "summary": "The client is looking for a team to automate their invoice processing using AI."
     },
     "missing_fields": [
-      "project_type",
       "budget",
       "currency",
       "deadline"
@@ -157,15 +152,15 @@
     "id": "9",
     "text": "need a simple app for delivery tracking, can pay Rs 150k, within 3 weeks plz",
     "error": null,
-    "seconds": 1.13,
-    "raw": "{\n  \"service\": \"mobile app\",\n  \"project_type\": \"delivery tracking\",\n  \"budget\": 150000,\n  \"currency\": \"PKR\",\n  \"deadline\": \"within 3 weeks\",\n  \"summary\": \"Client needs a simple delivery tracking mobile app with a budget of 150k PKR and a 3-week deadline.\"\n}",
+    "seconds": 1.07,
+    "raw": "{\n  \"service\": \"mobile app\",\n  \"project_type\": \"delivery tracking app\",\n  \"budget\": 150000,\n  \"currency\": \"PKR\",\n  \"deadline\": \"within 3 weeks\",\n  \"summary\": \"Client needs a delivery tracking mobile app within 3 weeks with a budget of 150000 PKR.\"\n}",
     "record": {
       "service": "mobile app",
-      "project_type": "delivery tracking",
+      "project_type": "delivery tracking app",
       "budget": 150000.0,
       "currency": "PKR",
       "deadline": "within 3 weeks",
-      "summary": "Client needs a simple delivery tracking mobile app with a budget of 150k PKR and a 3-week deadline."
+      "summary": "Client needs a delivery tracking mobile app within 3 weeks with a budget of 150000 PKR."
     },
     "missing_fields": [],
     "needs_review": false
@@ -174,35 +169,36 @@
     "id": "10",
     "text": "hi we want redesgin of our wesbite look and feel, budget 800 usd, no rush",
     "error": null,
-    "seconds": 0.79,
-    "raw": "{\n  \"service\": \"UI/UX design\",\n  \"project_type\": \"redesign\",\n  \"budget\": 800,\n  \"currency\": \"USD\",\n  \"deadline\": \"no rush\",\n  \"summary\": \"The client wants a website redesign with a budget of 800 USD and no rush deadline.\"\n}",
+    "seconds": 1.18,
+    "raw": "{\"service\": \"web development\", \"project_type\": \"website redesign\", \"budget\": 800, \"currency\": \"USD\", \"deadline\": null, \"summary\": \"The client wants a website redesign with a budget of 800 USD and no specific deadline.\"}",
     "record": {
-      "service": "UI/UX design",
-      "project_type": "redesign",
+      "service": "web development",
+      "project_type": "website redesign",
       "budget": 800.0,
       "currency": "USD",
-      "deadline": "no rush",
-      "summary": "The client wants a website redesign with a budget of 800 USD and no rush deadline."
+      "deadline": null,
+      "summary": "The client wants a website redesign with a budget of 800 USD and no specific deadline."
     },
-    "missing_fields": [],
-    "needs_review": false
+    "missing_fields": [
+      "deadline"
+    ],
+    "needs_review": true
   },
   {
     "id": "11",
     "text": "Can you help us with technology stuff for our shop? We have about 200000 PKR.",
     "error": null,
-    "seconds": 1.2,
-    "raw": "{\n  \"service\": \"other\",\n  \"project_type\": null,\n  \"budget\": 200000,\n  \"currency\": \"PKR\",\n  \"deadline\": null,\n  \"summary\": \"Inquiry for technology assistance for a shop with a budget of 200000 PKR.\"\n}",
+    "seconds": 0.85,
+    "raw": "{\"service\": \"other\", \"project_type\": \"shop technology stuff\", \"budget\": 200000, \"currency\": \"PKR\", \"deadline\": null, \"summary\": \"The user is inquiring about technology assistance for their shop with a budget of 200000 PKR.\"}",
     "record": {
       "service": "other",
-      "project_type": null,
+      "project_type": "shop technology stuff",
       "budget": 200000.0,
       "currency": "PKR",
       "deadline": null,
-      "summary": "Inquiry for technology assistance for a shop with a budget of 200000 PKR."
+      "summary": "The user is inquiring about technology assistance for their shop with a budget of 200000 PKR."
     },
     "missing_fields": [
-      "project_type",
       "deadline"
     ],
     "needs_review": true
@@ -211,15 +207,15 @@
     "id": "12",
     "text": "We are a small German company looking for an iOS app for booking meeting rooms. Budget is 4000 EUR, deadline 30 November.",
     "error": null,
-    "seconds": 1.03,
-    "raw": "{\n  \"service\": \"mobile app\",\n  \"project_type\": \"iOS app\",\n  \"budget\": 4000,\n  \"currency\": \"EUR\",\n  \"deadline\": \"30 November\",\n  \"summary\": \"A German company needs an iOS app for booking meeting rooms within a budget of 4000 EUR.\"\n}",
+    "seconds": 1.05,
+    "raw": "{\n  \"service\": \"mobile app\",\n  \"project_type\": \"iOS booking meeting rooms app\",\n  \"budget\": 4000,\n  \"currency\": \"EUR\",\n  \"deadline\": \"30 November\",\n  \"summary\": \"A German company is looking for an iOS meeting room booking app with a budget of 4000 EUR and a deadline of 30 November.\"\n}",
     "record": {
       "service": "mobile app",
-      "project_type": "iOS app",
+      "project_type": "iOS booking meeting rooms app",
       "budget": 4000.0,
       "currency": "EUR",
       "deadline": "30 November",
-      "summary": "A German company needs an iOS app for booking meeting rooms within a budget of 4000 EUR."
+      "summary": "A German company is looking for an iOS meeting room booking app with a budget of 4000 EUR and a deadline of 30 November."
     },
     "missing_fields": [],
     "needs_review": false
