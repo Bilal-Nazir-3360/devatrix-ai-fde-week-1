@@ -78,7 +78,8 @@ def extract(text, approach):
     # 3. Check the answer with Pydantic
     try:
         record = InquiryRecord.model_validate_json(clean_json(raw))
-    except ValidationError:
-        return {"record": None, "error": "invalid_output", "raw": raw, "seconds": seconds}
+    except ValidationError as e:
+        reason = e.errors()[0]["type"]
+        return {"record": None, "error": "invalid_output: " + reason, "raw": raw, "seconds": seconds}
 
     return {"record": record, "error": None, "raw": raw, "seconds": seconds}

@@ -1,0 +1,25 @@
+id,split,text,expected_service,expected_project_type,expected_budget,expected_currency,expected_deadline
+1,dev,"We need an online store for our clothing brand. Budget is 300000 PKR and we want it live by June.",web development,online store,300000,PKR,by June
+2,dev,"Can you build a mobile app for our gym? Not sure about the budget yet. Need it before summer.",mobile app,gym app,,,before summer
+3,dev,"Looking for a chatbot to answer customer questions on WhatsApp. We can pay 2000 EUR within 4 weeks.",AI automation,WhatsApp customer chatbot,2000,EUR,within 4 weeks
+4,dev,"Hello, we need some software for our company. Please contact us.",other,,,,
+5,dev,"Salam, we want a website for our school. Budget around 5 lakh PKR, need it in 2 months.",web development,school website,500000,PKR,in 2 months
+6,dev,"Need a logo and UI design for our startup app. Budget 10k. Deadline next Friday.",UI/UX design,startup app UI design,10000,,next Friday
+7,dev,"We run a dental clinic and need an appointment booking website. Our budget is 1,500 USD. Launch on 1 September.",web development,appointment booking website,1500,USD,1 September
+8,dev,"Looking for a team to automate our invoice processing with AI. Please share your rates.",AI automation,invoice processing automation,,,
+9,dev,"need a simple app for delivery tracking, can pay Rs 150k, within 3 weeks plz",mobile app,delivery tracking app,150000,PKR,within 3 weeks
+10,dev,"hi we want redesgin of our wesbite look and feel, budget 800 usd, no rush",UI/UX design,website redesign,800,USD,
+11,dev,"Can you help us with technology stuff for our shop? We have about 200000 PKR.",other,,200000,PKR,
+12,dev,"We are a small German company looking for an iOS app for booking meeting rooms. Budget is 4000 EUR, deadline 30 November.",mobile app,meeting room booking app,4000,EUR,30 November
+13,eval,"Please build a portfolio website for my photography business. I can spend 80000 PKR. Need it by 15 August.",web development,photography portfolio website,80000,PKR,by 15 August
+14,eval,"We want an AI assistant that reads our emails and sorts them. Budget is 3500 USD and we need it in 8 weeks.",AI automation,email sorting assistant,3500,USD,in 8 weeks
+15,eval,"Hi, we need a mobile app for our pharmacy to order medicines online. Please tell us the cost. Need it before Ramadan.",mobile app,pharmacy ordering app,,,before Ramadan
+16,eval,"We have an idea for a project, can we talk on call?",other,,,,
+17,eval,"Need ecommerce site for shoes. Budget 2 lakh, deadline end of next month.",web development,ecommerce shoe store,200000,,end of next month
+18,eval,"Our app looks outdated. We want a modern UI redesign. Budget is 1200 EUR, two weeks.",UI/UX design,app UI redesign,1200,EUR,two weeks
+19,eval,"Rs 50,000 only for a landing page, need it in 5 days.",web development,landing page,50000,PKR,in 5 days
+20,eval,"We want to build a chatbot that answers questions from our PDF documents.",AI automation,PDF question-answering chatbot,,,
+21,eval,"Looking for a web app for managing our warehouse stock. We have 6k USD and 3 months.",web development,warehouse stock management web app,6000,USD,3 months
+22,eval,"Do you provide IT support and server maintenance for our office? Monthly budget 40000 PKR.",other,IT support and server maintenance,40000,PKR,
+23,eval,"need app like uber for tractors, budget not fixed, launch asap",mobile app,tractor booking app,,,asap
+24,eval,"Our company wants an AI tool to summarize customer feedback. Budget is 2500 EUR, no deadline yet.",AI automation,customer feedback summarizer,2500,EUR,
