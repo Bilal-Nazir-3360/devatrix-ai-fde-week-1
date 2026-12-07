@@ -37,16 +37,16 @@
 
 ## 3. Dev results (used while improving the prompts)
 
-| Metric            | Simple        | Guided v1 | Guided v2 (final) |
-|-------------------|---------------|-----------|-------------------|
-| Valid-output rate | 83.3% (10/12) | 100%      | 100%              |
-| service           | 0.0%          | 100%      | 91.7%             |
-| project_type      | 50.0%         | 75.0%     | 83.3%             |
-| budget            | 83.3%         | 100%      | 100%              |
-| currency          | 83.3%         | 100%      | 100%              |
-| deadline          | 58.3%         | 91.7%     | 100%              |
-| Invented budgets  | 0             | 0         | 0                 |
-| Average latency   | 0.93 s        | 1.13 s    | 1.04 s            |
+| Metric | Simple | Guided v1 | Guided v2 (final) |
+|---|---|---|---|
+| Valid-output rate | 83.3% (10/12) | 100% | 100% |
+| service | 0.0% | 100% | 91.7% |
+| project_type | 50.0% | 75.0% | 83.3% |
+| budget | 83.3% | 100% | 100% |
+| currency | 83.3% | 100% | 100% |
+| deadline | 58.3% | 91.7% | 100% |
+| Invented budgets | 0 | 0 | 0 |
+| Average latency | 0.93 s | 1.13 s | 1.04 s |
 
 ## 4. Failures
 
@@ -65,7 +65,9 @@
 
 **Wrong or unusable labels (simple approach)**
 
-- The model made up its own service labels, for example "Online store development", "chatbot" and "portfolio website", instead of one fixed category. This is why `service` scored 0%, and it would break any system that routes inquiries by category.
+- The simple prompt was never given the list of allowed services, so it wrote its own labels. On the 12 eval rows, 9 returned a label, and none matched the expected one exactly, for example "Mobile app development" instead of `mobile app` (row 15), "portfolio website" and "ecommerce site" instead of `web development` (rows 13 and 17), and "Chatbot development" instead of `AI automation` (row 20). By my reading, all 9 describe the right kind of service.
+- The other 3 rows had no label: rows 19 and 23 failed validation (budget not a number), and row 16 returned `null`.
+- So the 0% `service` score comes from exact-match scoring against a fixed label set, not from the model failing to understand the request. It still matters in practice: free-text labels cannot be used to route inquiries to a team, and a system that sorts by category would break.
 
 **Guided approach misses**
 

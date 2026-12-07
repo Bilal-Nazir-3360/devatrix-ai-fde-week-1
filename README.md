@@ -122,25 +122,24 @@ The message gave no currency, so the tool leaves it empty and flags the record f
 
 ## Results on the 12 reserved examples
 
-Generated with `gemini-3.5-flash-lite` on the free tier, on YYYY-MM-DD.
-|----------------------------------------|
-| Metric               | Simple | Guided |
-|----------------------|--------|--------|
-| Valid-output rate    | 83.3%  | 100%   |
-| service correct      | 0.0%   | 91.7%  |
-| project_type correct | 58.3%  | 100%   |
-| budget correct       | 83.3%  | 100%   |
-| currency correct     | 75.0%  | 100%   |
-| deadline correct     | 83.3%  | 100%   |
-| Invented budgets     | 0      | 0      |
-| Average latency      | 3.37 s | 1.28 s |
-|----------------------------------------|
+Generated with `gemini-3.5-flash-lite` on the free tier, on 7 December 2026.
+
+| Metric | Simple | Guided |
+|---|---|---|
+| Valid-output rate | 83.3% | 100% |
+| service correct | 0.0% | 91.7% |
+| project_type correct | 58.3% | 100% |
+| budget correct | 83.3% | 100% |
+| currency correct | 75.0% | 100% |
+| deadline correct | 83.3% | 100% |
+| Invented budgets | 0 | 0 |
+| Average latency | 3.37 s | 1.28 s |
 
 How to read this:
 
 - A row that failed validation counts as wrong for every field, so the simple approach's field scores include its 2 failed rows.
-- Latency is the time of the successful API call only, averaged over valid rows. Retry waits are not included.
-- `service` is scored by exact match against a fixed label set (web development, mobile app, AI automation, UI/UX design, other). The simple prompt was not given that list, so its wording can differ from the expected labels. See the comparison report for the labels it actually returned.
+- Latency is the time of the successful API call only, averaged over valid rows. Retry waits are not included. It varies between runs (on dev, simple was 0.93 s and guided 1.04 s), so no speed conclusion is drawn.
+- `service` is scored by exact match against a fixed label set (web development, mobile app, AI automation, UI/UX design, other). The simple prompt was not given that list, so its wording can differ from the expected labels (for example "Mobile app development" instead of "mobile app"). See the comparison report for details.
 
 Full details, failures and the fairness caveats are in [`results/comparison_report.md`](results/comparison_report.md). Row-by-row expected and actual values are in `results/evaluation_*.json`.
 
@@ -161,12 +160,6 @@ Full details, failures and the fairness caveats are in [`results/comparison_repo
 - **Missing information:** fields stay `null`, the record is flagged `needs_review`, and the code never fills in a value
 - **API key:** read from `.env` only, never printed or committed
 
-**Wrong or unusable labels (simple approach)**
-
-- The simple prompt was never given the list of allowed services, so it wrote its own labels. On the 12 eval rows, 9 returned a label, and none matched the expected one exactly, for example "Mobile app development" instead of `mobile app` (row 15), "portfolio website" and "ecommerce site" instead of `web development` (rows 13 and 17), and "Chatbot development" instead of `AI automation` (row 20). By my reading, all 9 describe the right kind of service.
-- The other 3 rows had no label: rows 19 and 23 failed validation (budget not a number), and row 16 returned `null`.
-- So the 0% `service` score comes from exact-match scoring against a fixed label set, not from the model failing to understand the request. It still matters in practice: free-text labels cannot be used to route inquiries to a team, and a system that sorts by category would break.
-
 ## How this helps a software house
 
 A software house receives inquiries by email, WhatsApp and web forms, and someone has to read each one and copy the details into a tracker. This tool does the first pass automatically: it pulls out the service, budget, currency and deadline in a consistent format, so inquiries can be sorted and routed to the right team. Inquiries with missing details (no budget, unclear request) are flagged so a person asks the client, instead of the system guessing. It saves time on reading and copying, and the validation step means bad output is caught before it reaches the team's records.
@@ -175,7 +168,7 @@ A software house receives inquiries by email, WhatsApp and web forms, and someon
 
 - Only 24 fictional examples (12 for the final test), so small score differences mean little
 - One run per approach. No temperature is set, so model answers can vary a little between runs
-- The guided approach differs in three ways (prompt rules, a fixed label list, and the schema sent to the API), so the gap is not only due to prompt wording
+- The guided approach differs in two ways (prompt rules, including the fixed list of allowed services, and the schema sent to the API), so the gap is not only due to prompt wording
 - `project_type` matching is lenient (one shared word counts, like "app") and can still miss correct answers worded differently
 - `deadline` matching is lenient and the deadline is kept as written ("end of March"), not converted to a date
 - Some labels are judgment calls (for example a vague message labeled `other` while the model said `null`)
