@@ -70,7 +70,7 @@ def extract(text, approach):
     if not text or not text.strip():
         return {"record": None, "error": "empty_input", "raw": "", "seconds": 0}
 
-    # 2. Call the API, try up to 3 times if the provider fails
+    # 2. Call the API, try up to 3 times if the provider has a temporary problem
     raw = None
     last_error = ""
     seconds = 0
@@ -82,7 +82,11 @@ def extract(text, approach):
             break
         except Exception as e:
             last_error = type(e).__name__ + ": " + str(e)[:150]
-            time.sleep(5 * (attempt + 1))  # wait 5s, then 10s, then 15s
+            code = getattr(e, "code", None)
+            # bad key or bad request will not fix itself, so do not retry
+            if code in (400, 401, 403, 404) or attempt == 2:
+                break
+            time.sleep(5 * (attempt + 1))  # wait 5s, then 10s
 
     if raw is None:
         return {"record": None, "error": "provider_error: " + last_error,
