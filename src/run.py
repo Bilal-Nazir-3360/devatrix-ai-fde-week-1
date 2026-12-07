@@ -40,7 +40,7 @@ def run(approach, split):
             item["needs_review"] = len(missing) > 0
 
         results.append(item)
-        time.sleep(1)  # small pause so we don't hit the free tier limit
+        time.sleep(5)  # pause so we stay under the free tier limit
 
     # 2. Save everything to the results folder
     filename = "results/" + approach + "_" + split + ".json"

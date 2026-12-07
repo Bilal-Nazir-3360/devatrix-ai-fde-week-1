@@ -43,6 +43,24 @@ def clean_json(raw):
     return raw.strip()
 
 
+def call_api(text, approach):
+    if approach == "simple":
+        response = client.models.generate_content(
+            model=MODEL_ID,
+            contents=simple_prompt(text),
+        )
+    else:
+        response = client.models.generate_content(
+            model=MODEL_ID,
+            contents=guided_prompt(text),
+            config={
+                "response_mime_type": "application/json",
+                "response_schema": InquiryRecord,
+            },
+        )
+    return response.text or ""
+
+
 def extract(text, approach):
     """approach is 'simple' or 'guided'. Always returns a dict, never crashes."""
 
@@ -50,36 +68,30 @@ def extract(text, approach):
     if not text or not text.strip():
         return {"record": None, "error": "empty_input", "raw": "", "seconds": 0}
 
-    # 2. Call the API
-    start = time.time()
-    try:
-        if approach == "simple":
-            response = client.models.generate_content(
-                model=MODEL_ID,
-                contents=simple_prompt(text),
-            )
-        else:
-            response = client.models.generate_content(
-                model=MODEL_ID,
-                contents=guided_prompt(text),
-                config={
-                    "response_mime_type": "application/json",
-                    "response_schema": InquiryRecord,
-                },
-            )
-        raw = response.text or ""
-    except Exception as e:
-        seconds = round(time.time() - start, 2)
-        return {"record": None, "error": "provider_error: " + type(e).__name__,
-                "raw": "", "seconds": seconds}
+    # 2. Call the API, try up to 3 times if the provider fails
+    raw = None
+    last_error = ""
+    seconds = 0
+    for attempt in range(3):
+        start = time.time()
+        try:
+            raw = call_api(text, approach)
+            seconds = round(time.time() - start, 2)
+            break
+        except Exception as e:
+            last_error = type(e).__name__ + ": " + str(e)[:150]
+            time.sleep(5 * (attempt + 1))  # wait 5s, then 10s, then 15s
 
-    seconds = round(time.time() - start, 2)
+    if raw is None:
+        return {"record": None, "error": "provider_error: " + last_error,
+                "raw": "", "seconds": 0}
 
     # 3. Check the answer with Pydantic
     try:
         record = InquiryRecord.model_validate_json(clean_json(raw))
     except ValidationError as e:
         reason = e.errors()[0]["type"]
-        return {"record": None, "error": "invalid_output: " + reason, "raw": raw, "seconds": seconds}
+        return {"record": None, "error": "invalid_output: " + reason,
+                "raw": raw, "seconds": seconds}
 
     return {"record": record, "error": None, "raw": raw, "seconds": seconds}
