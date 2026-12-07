@@ -51,6 +51,11 @@ def run(approach, split):
 
 
 if __name__ == "__main__":
-    approach = sys.argv[1]  # simple or guided
-    split = sys.argv[2]     # dev or eval
-    run(approach, split)
+    ok = (
+        len(sys.argv) == 3
+        and sys.argv[1] in ("simple", "guided")
+        and sys.argv[2] in ("dev", "eval")
+    )
+    if not ok:
+        raise SystemExit("Usage: python -m src.run <simple|guided> <dev|eval>")
+    run(sys.argv[1], sys.argv[2])
