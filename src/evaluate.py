@@ -130,4 +130,6 @@ def evaluate(approach, split):
 
 
 if __name__ == "__main__":
+    if len(sys.argv) != 3:
+        raise SystemExit("Usage: python -m src.evaluate <approach> <split>, for example: guided eval")
     evaluate(sys.argv[1], sys.argv[2])
