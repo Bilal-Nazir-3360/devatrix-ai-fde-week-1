@@ -1,0 +1,397 @@
+{
+  "summary": {
+    "approach": "simple",
+    "split": "dev",
+    "total_rows": 12,
+    "valid_outputs": 10,
+    "valid_output_rate": 83.3,
+    "provider_errors": 0,
+    "field_correctness": {
+      "service": 0.0,
+      "project_type": 50.0,
+      "budget": 83.3,
+      "currency": 83.3,
+      "deadline": 58.3
+    },
+    "invented_budgets": 0,
+    "average_seconds": 0.93,
+    "failures": [
+      "Row 6: invalid_output: string_type",
+      "Row 9: invalid_output: float_parsing"
+    ]
+  },
+  "details": [
+    {
+      "id": "1",
+      "error": null,
+      "fields": {
+        "service": {
+          "expected": "web development",
+          "actual": "Online store development",
+          "correct": false
+        },
+        "project_type": {
+          "expected": "online store",
+          "actual": "E-commerce website",
+          "correct": false
+        },
+        "budget": {
+          "expected": 300000.0,
+          "actual": 300000.0,
+          "correct": true
+        },
+        "currency": {
+          "expected": "PKR",
+          "actual": "PKR",
+          "correct": true
+        },
+        "deadline": {
+          "expected": "by June",
+          "actual": "June",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "2",
+      "error": null,
+      "fields": {
+        "service": {
+          "expected": "mobile app",
+          "actual": "mobile app development",
+          "correct": false
+        },
+        "project_type": {
+          "expected": "gym app",
+          "actual": "Gym mobile app",
+          "correct": true
+        },
+        "budget": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "currency": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "deadline": {
+          "expected": "before summer",
+          "actual": "Before summer",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "3",
+      "error": null,
+      "fields": {
+        "service": {
+          "expected": "AI automation",
+          "actual": "chatbot",
+          "correct": false
+        },
+        "project_type": {
+          "expected": "WhatsApp customer chatbot",
+          "actual": "WhatsApp chatbot",
+          "correct": true
+        },
+        "budget": {
+          "expected": 2000.0,
+          "actual": 2000.0,
+          "correct": true
+        },
+        "currency": {
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        "deadline": {
+          "expected": "within 4 weeks",
+          "actual": "4 weeks",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "4",
+      "error": null,
+      "fields": {
+        "service": {
+          "expected": "other",
+          "actual": "software development",
+          "correct": false
+        },
+        "project_type": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "budget": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "currency": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "deadline": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "5",
+      "error": null,
+      "fields": {
+        "service": {
+          "expected": "web development",
+          "actual": "Website development",
+          "correct": false
+        },
+        "project_type": {
+          "expected": "school website",
+          "actual": "School website",
+          "correct": true
+        },
+        "budget": {
+          "expected": 500000.0,
+          "actual": 500000.0,
+          "correct": true
+        },
+        "currency": {
+          "expected": "PKR",
+          "actual": "PKR",
+          "correct": true
+        },
+        "deadline": {
+          "expected": "in 2 months",
+          "actual": "2 months",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "6",
+      "error": "invalid_output: string_type",
+      "fields": {
+        "service": {
+          "expected": "UI/UX design",
+          "actual": null,
+          "correct": false
+        },
+        "project_type": {
+          "expected": "startup app UI design",
+          "actual": null,
+          "correct": false
+        },
+        "budget": {
+          "expected": 10000.0,
+          "actual": null,
+          "correct": false
+        },
+        "currency": {
+          "expected": null,
+          "actual": null,
+          "correct": false
+        },
+        "deadline": {
+          "expected": "next Friday",
+          "actual": null,
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "7",
+      "error": null,
+      "fields": {
+        "service": {
+          "expected": "web development",
+          "actual": "appointment booking website",
+          "correct": false
+        },
+        "project_type": {
+          "expected": "appointment booking website",
+          "actual": "Website Development",
+          "correct": true
+        },
+        "budget": {
+          "expected": 1500.0,
+          "actual": 1500.0,
+          "correct": true
+        },
+        "currency": {
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        "deadline": {
+          "expected": "1 September",
+          "actual": "2024-09-01",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "8",
+      "error": null,
+      "fields": {
+        "service": {
+          "expected": "AI automation",
+          "actual": "AI invoice processing automation",
+          "correct": false
+        },
+        "project_type": {
+          "expected": "invoice processing automation",
+          "actual": null,
+          "correct": false
+        },
+        "budget": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "currency": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "deadline": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "9",
+      "error": "invalid_output: float_parsing",
+      "fields": {
+        "service": {
+          "expected": "mobile app",
+          "actual": null,
+          "correct": false
+        },
+        "project_type": {
+          "expected": "delivery tracking app",
+          "actual": null,
+          "correct": false
+        },
+        "budget": {
+          "expected": 150000.0,
+          "actual": null,
+          "correct": false
+        },
+        "currency": {
+          "expected": "PKR",
+          "actual": null,
+          "correct": false
+        },
+        "deadline": {
+          "expected": "within 3 weeks",
+          "actual": null,
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "10",
+      "error": null,
+      "fields": {
+        "service": {
+          "expected": "UI/UX design",
+          "actual": "Website redesign",
+          "correct": false
+        },
+        "project_type": {
+          "expected": "website redesign",
+          "actual": "Web Development / Design",
+          "correct": false
+        },
+        "budget": {
+          "expected": 800.0,
+          "actual": 800.0,
+          "correct": true
+        },
+        "currency": {
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        "deadline": {
+          "expected": null,
+          "actual": "No rush",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "11",
+      "error": null,
+      "fields": {
+        "service": {
+          "expected": "other",
+          "actual": "technology stuff",
+          "correct": false
+        },
+        "project_type": {
+          "expected": null,
+          "actual": "shop",
+          "correct": false
+        },
+        "budget": {
+          "expected": 200000.0,
+          "actual": 200000.0,
+          "correct": true
+        },
+        "currency": {
+          "expected": "PKR",
+          "actual": "PKR",
+          "correct": true
+        },
+        "deadline": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "12",
+      "error": null,
+      "fields": {
+        "service": {
+          "expected": "mobile app",
+          "actual": "iOS app development",
+          "correct": false
+        },
+        "project_type": {
+          "expected": "meeting room booking app",
+          "actual": "Booking meeting rooms",
+          "correct": true
+        },
+        "budget": {
+          "expected": 4000.0,
+          "actual": 4000.0,
+          "correct": true
+        },
+        "currency": {
+          "expected": "EUR",
+          "actual": "EUR",
+          "correct": true
+        },
+        "deadline": {
+          "expected": "30 November",
+          "actual": "2023-11-30",
+          "correct": false
+        }
+      }
+    }
+  ]
+}
